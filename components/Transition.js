@@ -1,5 +1,7 @@
+import { MotionConfig } from "framer-motion";
+
 const Transition = ({ children }) => {
-    return children;
-  };
-  
-  export default Transition;
+  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
+};
+
+export default Transition;

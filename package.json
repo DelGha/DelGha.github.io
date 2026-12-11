@@ -1,5 +1,8 @@
 
 {
+  "overrides": {
+  "postcss": "^8.5.23"
+  },
   "name": "git_pages",
   "version": "0.1.0",
   "private": true,
